@@ -1,0 +1,15 @@
+{
+  "name": "@my-app/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/repl.js",
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch & node --watch dist/repl.js",
+    "start": "node dist/repl.js"
+  },
+  "dependencies": {
+    "@my-app/core": "*"
+  }
+}

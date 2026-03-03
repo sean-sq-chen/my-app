@@ -1,0 +1,16 @@
+{
+  "name": "my-app",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc --build packages/core packages/api packages/cli",
+    "dev:api": "npm run dev --workspace=packages/api",
+    "dev:cli": "npm run dev --workspace=packages/cli",
+    "clean": "tsc --build --clean packages/core packages/api packages/cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
